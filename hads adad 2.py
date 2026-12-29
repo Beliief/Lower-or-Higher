@@ -17,4 +17,4 @@ while y_n != 'yes':
         n_pc = random.randint(n_pcmin, n_pc)
     print ('Is it', n_pc, '?')
     y_n = input()
-print ('Ezzzzzzz...')
+print ('Ez...')
